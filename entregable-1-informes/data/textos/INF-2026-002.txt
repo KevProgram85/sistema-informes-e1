@@ -1,0 +1,1 @@
+Se analizaron los tickets atendidos por la mesa de ayuda durante las últimas dos semanas. El tiempo promedio de primera respuesta fue de 18 minutos, cumpliendo el objetivo en incidencias de baja complejidad, aunque las solicitudes relacionadas con permisos de software y perfiles de usuario mostraron demoras mayores por derivación manual.
